@@ -1,0 +1,17 @@
+{
+  "name": "ai-pilot-command-center",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Talkdesk AI Pilot Command Center \u2014 Snowflake-backed team dashboard (static site, deploys to Vercel).",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "refresh:snowflake": "python3 scripts/refresh_from_snowflake.py",
+    "refresh:csv": "python3 scripts/rebuild_from_csvs.py",
+    "test": "node tests/parity.mjs",
+    "deploy": "npx vercel --prod",
+    "publish:sanitize": "python3 scripts/sanitize_snapshot.py"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

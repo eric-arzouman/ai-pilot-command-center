@@ -1,0 +1,13 @@
+node_modules/
+.vercel/
+.DS_Store
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+# Raw Snowflake exports contain customer data — never commit them
+*.csv
+# Full-detail snapshot (customer names / IDs) — never commit
+private/
